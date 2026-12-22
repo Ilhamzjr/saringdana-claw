@@ -1,0 +1,43 @@
+name: extract-source
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract archive into repository root
+        run: |
+          python3 - <<'PY'
+          import shutil, zipfile, pathlib
+          root = pathlib.Path('.')
+          tmp = pathlib.Path('/tmp/extracted')
+          if tmp.exists(): shutil.rmtree(tmp)
+          tmp.mkdir(parents=True)
+          with zipfile.ZipFile('saringdana-claw.zip') as z:
+              for name in z.namelist(): print(name)
+              z.extractall(tmp)
+          entries = [p for p in tmp.iterdir() if p.name != '__MACOSX']
+          src = entries[0] if len(entries) == 1 and entries[0].is_dir() else tmp
+          for p in list(src.iterdir()):
+              dest = root / p.name
+              if dest.exists():
+                  shutil.rmtree(dest) if dest.is_dir() else dest.unlink()
+              shutil.move(str(p), str(dest))
+          pathlib.Path('saringdana-claw.zip').unlink()
+          wf = root / '.github/workflows/extract.yml'
+          if wf.exists(): wf.unlink()
+          try: (root / '.github/workflows').rmdir()
+          except OSError: pass
+          try: (root / '.github').rmdir()
+          except OSError: pass
+          files = [str(p) for p in root.rglob('*') if p.is_file() and '.git' not in p.parts]
+          print('FILES', len(files))
+          for f in sorted(files): print(f)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add SaringDana Claw source files"
+          git push
