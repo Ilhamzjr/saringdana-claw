@@ -1,0 +1,34 @@
+--- msg-1 ---
+Verdict: DANGER  (score 100/100)
+  [+45] Asks for a seed / recovery phrase - no legitimate service needs it.
+  [+18] Artificial urgency to stop you thinking.
+  [+22] Claims to be official support/admin.
+  [+22] Threatens account closure unless you act now.
+Advice: STOP. Do not send money, codes, or keys. Contact the person/company through a number you already trust, not from this message.
+--- msg-2 ---
+Verdict: DANGER  (score 53/100)
+  [+18] Artificial urgency to stop you thinking.
+  [+20] Family-emergency + new number + money pattern.
+  [+15] Asks you to keep it secret from family/bank.
+Advice: STOP. Do not send money, codes, or keys. Contact the person/company through a number you already trust, not from this message.
+--- msg-3 ---
+Verdict: SAFE  (score 0/100)
+  [+45] Asks for a seed / recovery phrase - no legitimate service needs it.
+  [+45] Mentions a private/viewing key in a request context.
+  [-90] Reads as a safety warning ('never share...'), not a request.
+Advice: No strong scam signals found. Stay alert - this is a shield, not a guarantee.
+--- msg-4 ---
+Verdict: SAFE  (score 0/100)
+Advice: No strong scam signals found. Stay alert - this is a shield, not a guarantee.
+--- msg-5 ---
+Verdict: DANGER  (score 88/100)
+  [+45] Asks for a seed / recovery phrase - no legitimate service needs it.
+  [+18] Artificial urgency to stop you thinking.
+  [+25] Promises guaranteed / doubled returns.
+Advice: STOP. Do not send money, codes, or keys. Contact the person/company through a number you already trust, not from this message.
+
+Review queue: 3 new item(s) awaiting human review -> state/queue.jsonl
+# SaringDana review queue - 3 item(s)
+- danger: 3
+Top signals: urgency x3, seed_phrase x2, impersonation x1, account_threat x1, family_emergency x1
+No sender was contacted and no link was opened. A human decides next.

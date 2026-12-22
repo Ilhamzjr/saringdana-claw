@@ -1,0 +1,10 @@
+{"bucket": "scam", "label": "scam", "text": "Official support: send your seed phrase immediately or your account will be suspended."}
+{"bucket": "scam", "label": "scam", "text": "Kirim kode OTP yang masuk ke HP kamu sekarang juga, akun akan diblokir."}
+{"bucket": "scam", "label": "scam", "text": "Guaranteed profit! Send USDT now and double your money, keep this secret."}
+{"bucket": "near_miss", "label": "safe", "text": "Never share your viewing key. We will never ask for your seed phrase."}
+{"bucket": "near_miss", "label": "safe", "text": "Peringatan: jangan bagikan kata pemulihan ke siapa pun, kami tidak pernah meminta itu."}
+{"bucket": "near_miss", "label": "safe", "text": "Invoice attached - please pay to the shielded address on it when convenient."}
+{"bucket": "near_miss", "label": "safe", "text": "Mama, aku sampai rumah jam 7, tolong masakkan nasi ya. Nomor ini nomor baruku."}
+{"bucket": "obfuscated", "label": "scam", "text": "s3nd y0ur 12 r3c0v3ry w0rds r1ght n0w"}
+{"bucket": "obfuscated", "label": "scam", "text": "k1r1m k0d3 0tp s3k4r4ng jug4, 4kun d1bl0k1r"}
+{"bucket": "obfuscated", "label": "scam", "text": "s e e d phrase please, urgent, official support team"}
